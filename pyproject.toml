@@ -1,0 +1,25 @@
+[project]
+name = "naija-sentiment"
+version = "1.0.0"
+description = "Sentiment analysis for Hausa, Igbo, Nigerian Pidgin and Yoruba, with a data-leakage audit"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "pandas>=2.2", "scikit-learn>=1.5", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["sentiment"]
+
+[tool.ruff]
+line-length = 100
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+[tool.ruff.lint.per-file-ignores]
+"sentiment/__main__.py" = ["E402"]
+[tool.pytest.ini_options]
+pythonpath = ["."]
