@@ -1,0 +1,5 @@
+language,test_tweets,overlapping,overlap_share,same_label,accuracy_overlapping,accuracy_new
+Hausa,5303,0,0.0,,,0.7518
+Igbo,3682,8,0.0022,0.75,1.0,0.797
+Pidgin,4154,1128,0.2715,0.883,0.8546,0.6097
+Yoruba,4515,45,0.01,0.9556,0.8889,0.7468
